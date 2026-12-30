@@ -110,5 +110,5 @@ Then open http://localhost:3002 in your browser.
 
 **Bharath Kumar**
 
-- [GitHub]: (https://github.com/bharath71000-max)
-- [LinkedIn]: (https://linkedin.com/in/bharath-kumar-833471391)
+- [GitHub](https://github.com/bharath71000-max)
+- [LinkedIn](https://linkedin.com/in/bharath-kumar-833471391)
